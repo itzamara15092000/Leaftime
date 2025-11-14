@@ -1,0 +1,13 @@
+/backend
+   ├─ server.js
+   ├─ /config
+   ├─ /models
+   ├─ /routes
+   └─ /controllers
+
+/frontend
+   ├─ /src
+       ├─ /components
+       ├─ /pages
+       ├─ /services
+       └─ /styles
